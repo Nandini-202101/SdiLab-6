@@ -1,1 +1,2 @@
-This is my new file
+gitThis is my new file
+hello
